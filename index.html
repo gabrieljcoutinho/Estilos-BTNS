@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Botões Fechar X - Estilos</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    background: #f0f0f0;
+  }
+
+  .btn {
+    width: 50px;
+    height: 50px;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+  }
+
+  /* 1. Básico Preto */
+  .btn1 { background: #000; color: #fff; }
+
+  /* 2. Básico Branco */
+  .btn2 { background: #fff; color: #000; border: 2px solid #000; }
+
+  /* 3. Vermelho sólido */
+  .btn3 { background: #e74c3c; color: #fff; border-radius: 50%; }
+
+  /* 4. Verde sólido */
+  .btn4 { background: #2ecc71; color: #fff; border-radius: 50%; }
+
+  /* 5. Azul sombra */
+  .btn5 { background: #3498db; color: #fff; box-shadow: 0 4px 6px rgba(0,0,0,0.3); border-radius: 8px; }
+
+  /* 6. Gradiente laranja */
+  .btn6 { background: linear-gradient(45deg, #f39c12, #e67e22); color: #fff; border-radius: 8px; }
+
+  /* 7. Hover giratório */
+  .btn7 { background: #9b59b6; color: #fff; border-radius: 50%; }
+  .btn7:hover { transform: rotate(90deg); }
+
+  /* 8. Neom azul */
+  .btn8 { background: #111; color: #0ff; text-shadow: 0 0 5px #0ff; border-radius: 50%; }
+
+  /* 9. Neom rosa */
+  .btn9 { background: #111; color: #ff00ff; text-shadow: 0 0 8px #ff00ff; border-radius: 8px; }
+
+  /* 10. Com borda dupla */
+  .btn10 { background: #fff; color: #e74c3c; border: 3px double #e74c3c; border-radius: 6px; }
+
+  /* 11. Transparente com borda */
+  .btn11 { background: transparent; color: #000; border: 2px solid #000; border-radius: 50%; }
+
+  /* 12. Sombra interna */
+  .btn12 { background: #3498db; color: #fff; box-shadow: inset 0 0 5px #000; border-radius: 50%; }
+
+  /* 13. Hover aumento */
+  .btn13 { background: #e67e22; color: #fff; border-radius: 50%; }
+  .btn13:hover { transform: scale(1.2); }
+
+  /* 14. Hover cor invertida */
+  .btn14 { background: #2ecc71; color: #fff; border-radius: 8px; }
+  .btn14:hover { background: #fff; color: #2ecc71; border: 2px solid #2ecc71; }
+
+  /* 15. Brilho no hover */
+  .btn15 { background: #9b59b6; color: #fff; border-radius: 50%; }
+  .btn15:hover { box-shadow: 0 0 15px #9b59b6; }
+
+  /* 16. Estilo quadrado com cantos arredondados */
+  .btn16 { background: #e74c3c; color: #fff; border-radius: 12px; }
+
+  /* 17. Gradiente azul + hover sombra */
+  .btn17 { background: linear-gradient(135deg, #3498db, #2980b9); color: #fff; border-radius: 50%; }
+  .btn17:hover { box-shadow: 0 0 10px #2980b9; }
+
+  /* 18. Hover rodando + escala */
+  .btn18 { background: #1abc9c; color: #fff; border-radius: 50%; }
+  .btn18:hover { transform: rotate(180deg) scale(1.3); }
+
+  /* 19. Estilo minimalista */
+  .btn19 { background: transparent; color: #e74c3c; font-size: 24px; }
+
+  /* 20. Hover invertendo cores e sombra */
+  .btn20 { background: #34495e; color: #fff; border-radius: 50%; }
+  .btn20:hover { background: #fff; color: #34495e; box-shadow: 0 0 10px #34495e; }
+
+  /* 21. Neon vermelho */
+  .btn21 { background: #111; color: #ff073a; text-shadow: 0 0 5px #ff073a, 0 0 10px #ff073a, 0 0 20px #ff073a; border-radius: 50%; }
+
+  /* 22. Neon azul */
+  .btn22 { background: #111; color: #00f; text-shadow: 0 0 5px #00f, 0 0 10px #00f, 0 0 20px #00f; border-radius: 50%; }
+
+  /* 23. Botão 3D */
+  .btn23 { background: #e74c3c; color: #fff; border-bottom: 4px solid #c0392b; border-radius: 6px; }
+  .btn23:active { transform: translateY(4px); border-bottom: 0; }
+
+  /* 24. Pulse vermelho */
+  .btn24 { background: #e74c3c; color: #fff; border-radius: 50%; animation: pulse 2s infinite; }
+  @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.2); } 100% { transform: scale(1); } }
+
+  /* 25. Pulse azul */
+  .btn25 { background: #3498db; color: #fff; border-radius: 50%; animation: pulse 2s infinite; }
+
+  /* 26. Bordas animadas */
+  .btn26 { background: transparent; color: #2ecc71; border: 2px solid #2ecc71; border-radius: 8px; position: relative; overflow: hidden; }
+  .btn26::before { content:""; position:absolute; top:0; left:-100%; width:100%; height:100%; background: rgba(46, 204, 113,0.5); transform: skewX(-20deg); transition: 0.5s; }
+  .btn26:hover::before { left: 100%; }
+
+  /* 27. Glow laranja */
+  .btn27 { background: #f39c12; color: #fff; box-shadow: 0 0 10px #f39c12, 0 0 20px #f39c12; border-radius: 50%; }
+  .btn27:hover { box-shadow: 0 0 20px #f39c12, 0 0 30px #f39c12; }
+
+  /* 28. Hover flip */
+  .btn28 { background: #9b59b6; color: #fff; border-radius: 50%; perspective: 100px; }
+  .btn28:hover { transform: rotateY(180deg); }
+
+  /* 29. Hover shake */
+  .btn29 { background: #1abc9c; color: #fff; border-radius: 50%; }
+  .btn29:hover { animation: shake 0.5s; }
+  @keyframes shake { 0%{transform:translateX(0)}25%{transform:translateX(-5px)}50%{transform:translateX(5px)}75%{transform:translateX(-5px)}100%{transform:translateX(0)} }
+
+  /* 30. Estilo cartão */
+  .btn30 { background: #ecf0f1; color: #e74c3c; border-radius: 12px; border: 1px solid #e74c3c; box-shadow: 0 4px 6px rgba(0,0,0,0.2); }
+
+  /* 31. Gradiente arco-íris */
+  .btn31 { background: linear-gradient(45deg, #ff0000,#ff7f00,#ffff00,#00ff00,#0000ff,#4b0082,#8b00ff); color:#fff; border-radius:50%; }
+
+  /* 32. Hover rotação completa */
+  .btn32 { background: #34495e; color: #fff; border-radius: 50%; }
+  .btn32:hover { transform: rotate(360deg); }
+
+  /* 33. Hover zoom + rotação */
+  .btn33 { background: #2ecc71; color: #fff; border-radius: 50%; }
+  .btn33:hover { transform: scale(1.5) rotate(90deg); }
+
+  /* 34. Sombra externa + interna */
+  .btn34 { background: #3498db; color: #fff; border-radius: 50%; box-shadow: 0 0 10px #2980b9, inset 0 0 5px #1abc9c; }
+
+  /* 35. Contorno animado */
+  .btn35 { background: transparent; color: #e74c3c; border: 2px solid #e74c3c; border-radius:50%; position: relative; }
+  .btn35::after { content:""; position:absolute; top:0; left:0; width:100%; height:100%; border-radius:50%; border:2px dashed #e74c3c; animation: rotateBorder 2s linear infinite; }
+  @keyframes rotateBorder { 0%{transform:rotate(0deg);} 100%{transform:rotate(360deg);} }
+
+  /* 36. Hover sombra colorida */
+  .btn36 { background: #9b59b6; color: #fff; border-radius: 50%; }
+  .btn36:hover { box-shadow: 0 0 10px #e74c3c, 0 0 20px #3498db, 0 0 30px #2ecc71; }
+
+  /* 37. Hover rotação + glow */
+  .btn37 { background: #1abc9c; color: #fff; border-radius: 50%; }
+  .btn37:hover { transform: rotate(180deg); box-shadow: 0 0 20px #1abc9c; }
+
+  /* 38. Hover scale + shadow */
+  .btn38 { background: #e67e22; color: #fff; border-radius: 8px; }
+  .btn38:hover { transform: scale(1.3); box-shadow: 0 0 10px #e67e22; }
+
+  /* 39. Hover invertendo cores com borda */
+  .btn39 { background: #34495e; color: #fff; border-radius: 50%; }
+  .btn39:hover { background: #fff; color: #34495e; border: 2px solid #34495e; }
+
+  /* 40. Hover explodindo sombra */
+  .btn40 { background: #e74c3c; color: #fff; border-radius: 50%; }
+  .btn40:hover { box-shadow: 0 0 20px #e74c3c, 0 0 40px #e74c3c, 0 0 60px #e74c3c; }
+
+</style>
+</head>
+<body>
+
+<button class="btn btn1">X</button>
+<button class="btn btn2">X</button>
+<button class="btn btn3">X</button>
+<button class="btn btn4">X</button>
+<button class="btn btn5">X</button>
+<button class="btn btn6">X</button>
+<button class="btn btn7">X</button>
+<button class="btn btn8">X</button>
+<button class="btn btn9">X</button>
+<button class="btn btn10">X</button>
+<button class="btn btn11">X</button>
+<button class="btn btn12">X</button>
+<button class="btn btn13">X</button>
+<button class="btn btn14">X</button>
+<button class="btn btn15">X</button>
+<button class="btn btn16">X</button>
+<button class="btn btn17">X</button>
+<button class="btn btn18">X</button>
+<button class="btn btn19">X</button>
+<button class="btn btn20">X</button>
+<button class="btn btn21">X</button>
+<button class="btn btn22">X</button>
+<button class="btn btn23">X</button>
+<button class="btn btn24">X</button>
+<button class="btn btn25">X</button>
+<button class="btn btn26">X</button>
+<button class="btn btn27">X</button>
+<button class="btn btn28">X</button>
+<button class="btn btn29">X</button>
+<button class="btn btn30">X</button>
+<button class="btn btn31">X</button>
+<button class="btn btn32">X</button>
+<button class="btn btn33">X</button>
+<button class="btn btn34">X</button>
+<button class="btn btn35">X</button>
+<button class="btn btn36">X</button>
+<button class="btn btn37">X</button>
+<button class="btn btn38">X</button>
+<button class="btn btn39">X</button>
+<button class="btn btn40">X</button>
+
+</body>
+</html>
